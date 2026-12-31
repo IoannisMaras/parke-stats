@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Παρκέ</title><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css"></head>
+<body data-view="home">
+<canvas id="gl"></canvas><div id="shade"></div>
+<section id="home" class="split">
+  <div class="panel">
+    <h1>Παρκέ</h1>
+    <div id="resume"></div>
+    <form id="setup" autocomplete="off">
+      <div class="row"><label class="grow">Παίκτης<input id="f-name" maxlength="24" placeholder="Όνομα και επώνυμο"></label><label class="num">Νούμερο<input id="f-number" inputmode="numeric" maxlength="2"></label></div>
+      <div class="row"><label class="grow">Ομάδα<input id="f-team" maxlength="18" placeholder="Η ομάδα του"></label><label class="grow">Αντίπαλος<input id="f-opp" maxlength="18" placeholder="Με ποιον παίζει"></label></div>
+      <div class="row"><fieldset><legend>Φανέλα</legend><div id="f-color" class="sw"></div></fieldset><fieldset><legend>Δέρμα</legend><div id="f-skin" class="sw"></div></fieldset></div>
+      <div class="row"><fieldset><legend>Μαλλιά</legend><div id="f-hair" class="seg"></div></fieldset><fieldset><legend>Λεπτά περιόδου</legend><div id="f-min" class="seg"></div></fieldset></div>
+      <button class="go" type="submit">Τζάμπολ</button>
+    </form>
+    <div id="past"></div>
+  </div>
+</section>
+<section id="live">
+  <header id="bug">
+    <button class="side" id="b-home"><span class="tn"></span><b></b></button>
+    <button id="b-clock"><b></b><span></span></button>
+    <button class="side opp" id="b-away"><b></b><span class="tn"></span></button>
+  </header>
+  <div id="line"></div>
+  <div id="feed"></div>
+  <div id="hint"></div>
+  <div id="shots" class="pad"></div>
+  <div id="acts" class="pad"></div>
+  <div id="bar">
+    <button class="tool" id="t-menu" aria-label="Μενού"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="tool" id="t-undo"><svg viewBox="0 0 24 24"><path d="M9 6 4 11l5 5M4 11h10a6 6 0 0 1 6 6v1"/></svg><span>Αναίρεση</span></button>
+  </div>
+  <button class="key sub" id="t-sub"><i></i></button>
+</section>
+<section id="stats" class="split"><div class="panel"></div></section>
+<div id="focus"></div>
+<div id="pickbar"></div>
+<div id="sheet" hidden><div class="back"></div><div class="card"></div></div>
+<div id="toast"></div>
+<script src="gl.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body></html>
